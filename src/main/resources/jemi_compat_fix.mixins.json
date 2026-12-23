@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.dsh.jemicompatfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "JemiTooltipBuilderMixin",
+    "JemiRecipeExtrasBuilderMixin",
+    "JemiPlaceableMixin",
+    "JemiTextWidgetMixin",
+    "JemiRecipeLayoutBuilderMixin",
+    "JemiRecipeSlotMixin",
+    "JemiRecipeSlotBuilderMixin",
+    "JemiRecipeSlotDrawableMixin",
+    "JemiScrollBoxWidgetMixin",
+    "JemiScrollGridWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
